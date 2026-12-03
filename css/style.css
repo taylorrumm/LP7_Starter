@@ -1,11 +1,12 @@
 /* ===== GENERAL STYLES ===== */
 * {box-sizing: border-box;}
+*:focus-visible
 /* ===== NAVIGATION ===== */
 body {background-color: #FFF8E7;}
+nav ul {flex-wrap: wrap}
 /* ===== SKIP NAVIGATION ===== */
 a {color: #7A3B10;}
-a:hover {color: #B56A2D;}
-a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {outline: 3px solid #D69B45; outline-offset: 3px;}
+a:hover, a:focus-visible {color: #B56A2D;}
 /* ===== HEADER ===== */
 header {color: #3A2418; font-size: 1rem; line-height: 1.6; font-weight: bold;}
 header p, nav ul {color: #7A3B10;}
