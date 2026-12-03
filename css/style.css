@@ -15,13 +15,12 @@ header nav ul {color: #7A3B10;}
 #hero h1 {color: #FFFFFF; font-size: 2.5rem; text-align: center;}
 #hero p {color: #FFFFFF; font-size: 1.125rem; line-height: 1.6; text-align: center;}
 /* ===== ABOUT SECTION ===== */
-#about h2 {color: #6B4423; font-size: 1.8rem;"}
-p {color: #3A2418: font-size: 1rem; line-height: 1.6;}
+main > section:not(#hero) 
+h2 {color: #6B4423; font-size: 1.8rem;"}
+section p {color: #3A2418: font-size: 1rem; line-height: 1.6;}
 h3 {color: #6B4423; font-size: 1.3rem; font-style: italic;}
 /* ===== SCHEDULE SECTION ===== */
-#schedule h2 {color: #6B4423; font-size: 1.8rem;}
-#schedule p {color: #3A2418; font-size: 1rem; line-height: 1.6;}
-#schedule h3 {color: #6B4423; font-size: 1.3rem; font-style: italic;}
+
 /* ===== REGISTER SECTION ===== */
 #register {background-color: #F3E5D0;}
 #register h2 {color: #6B4423; font-size: 1.8rem;}
