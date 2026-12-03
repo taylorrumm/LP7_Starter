@@ -1,31 +1,31 @@
 /* ===== GENERAL STYLES ===== */
 * {box-sizing: border-box;}
 /* ===== NAVIGATION ===== */
-body {"background-color: #FFF8E7;"}
+body {background-color: #FFF8E7;}
 /* ===== SKIP NAVIGATION ===== */
-a {"color: #7A3B10;"}
+a {color: #7A3B10;}
 a:hover {color: #B56A2D;}
-a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea: focus-visible {outline: 3px solid #D69B45; outline-offset: 3px;}
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {outline: 3px solid #D69B45; outline-offset: 3px;}
 /* ===== HEADER ===== */
-header {"color: #3A2418; font-size: 1rem; line-height: 1.6; font-weight: bold;"}
-header p, nav ul {"color: #7A3B10;"}
+header {color: #3A2418; font-size: 1rem; line-height: 1.6; font-weight: bold;}
+header p, nav ul {color: #7A3B10;}
 /* ===== HERO SECTION ===== */
-#hero {"background-color: #6B4423;"}
-#hero h1 {"color: #FFFFFF; font-size: 2.5rem; text-align: center;"}
-#hero p {"color: #FFFFFF; font-size: 1.125rem; line-height: 1.6; text-align: center;"}
+#hero {background-color: #6B4423;}
+#hero h1 {color: #FFFFFF; font-size: 2.5rem; text-align: center;}
+#hero p {color: #FFFFFF; font-size: 1.125rem; line-height: 1.6; text-align: center;}
 /* ===== ABOUT SECTION ===== */
-#about h2 {"color: #6B4423; font-size: 1.8rem;"}
-#about p {"color: #3A2418; font-size: 1rem; line-height: 1.6;"}
-#about h3 {"color: #6B4423; font-size: 1.3rem; font-style: italic;"}
+#about h2 {color: #6B4423; font-size: 1.8rem;"}
+#about p {"color: #3A2418; font-size: 1rem; line-height: 1.6;}
+#about h3 {color: #6B4423; font-size: 1.3rem; font-style: italic;}
 /* ===== SCHEDULE SECTION ===== */
-#schedule h2 {"color: #6B4423; font-size: 1.8rem;"}
-#schedule p {"color: #3A2418; font-size: 1rem; line-height: 1.6;"}
-#schedule h3 {"color: #6B4423; font-size: 1.3rem; font-style: italic;"}
+#schedule h2 {color: #6B4423; font-size: 1.8rem;}
+#schedule p {color: #3A2418; font-size: 1rem; line-height: 1.6;}
+#schedule h3 {color: #6B4423; font-size: 1.3rem; font-style: italic;}
 /* ===== REGISTER SECTION ===== */
-#register {"background-color: #F3E5D0;"}
-#register h2 {"color: #6B4423; font-size: 1.8rem;"}
-#register p {"color: #3A2418; font-size: 1rem; line-height: 1.6;"}
+#register {background-color: #F3E5D0;}
+#register h2 {color: #6B4423; font-size: 1.8rem;}
+#register p {color: #3A2418; font-size: 1rem; line-height: 1.6;}
 /* ===== FORM ===== */
-form {"border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;"}
+form {border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;}
 /* ===== FOOTER ===== */
-footer p {"color: #3A2418; font-size: 1rem; line-height: 1.6;"}
+footer p {color: #3A2418; font-size: 1rem; line-height: 1.6;}
