@@ -1,13 +1,13 @@
 /* ===== GENERAL STYLES ===== */
 * {box-sizing: border-box;}
 *:focus-visible
-p {color: #3A2418: font-size: 1rem; line-height: 1.6;}
+p {color: #3A2418; font-size: 1rem; line-height: 1.6;}
 body {background-color: #FFF8E7;}
 header h1 {color: #FFFFFF; font-size: 2.5rem; text-align: center;}
-h2 {color: #6B4423; font-size: 1.8rem;"}
+h2 {color: #6B4423; font-size: 1.8rem;}
 h3 {color: #6B4423; font-size: 1.3rem; font-style: italic;}
 /* ===== NAVIGATION ===== */
-nav ul {flex-wrap: wrap}
+nav ul {flex-wrap: wrap; color: #7A3B10;}
 /* ===== SKIP NAVIGATION ===== */
 a {color: #7A3B10;}
 a:hover, a:focus-visible {color: #B56A2D;}
