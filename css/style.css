@@ -17,6 +17,6 @@ header p {color: #3A2418; font-size: 1rem; line-height: 1.6; font-weight: bold;}
 /* ===== REGISTER SECTION ===== */    
 #register {background-color: #F3E5D0;}
 /* ===== NAVIGATION ===== */    
-nav ul {color: #7A3B10; flex-wrap: wrap;}
+nav ul {color: #7A3B10; display: flex;}
 /* ===== FORM ===== */    
 form {border: 2px solid #6B4423; border-radius: 8px; padding: 1.5rem;}
